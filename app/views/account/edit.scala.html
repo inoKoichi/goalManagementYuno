@@ -1,0 +1,12 @@
+@(account: Account)
+
+<h1>アカウント編集</h1>
+
+<form action="/accounts/edit/@account.accountId" method="POST">
+    ユーザID: <input type="text" name="userId" value="@account.userId"><br>
+    氏名: <input type="text" name="userName" value="@account.userName"><br>
+    メール: <input type="text" name="mailAddress" value="@account.mailAddress"><br>
+    <button type="submit">更新</button>
+</form>
+
+<a href="/accounts">戻る</a>

@@ -1,0 +1,8 @@
+# Accounts
+GET     /accounts                controllers.AccountController.list()
+GET     /accounts/create         controllers.AccountController.createForm()
+POST    /accounts/create         controllers.AccountController.create(request: Request)
+GET     /accounts/edit/:id       controllers.AccountController.editForm(id: Integer)
+POST    /accounts/edit/:id       controllers.AccountController.update(request: Request, id: Integer)
+GET     /accounts/delete/:id     controllers.AccountController.deleteForm(id: Integer)
+POST    /accounts/delete/:id     controllers.AccountController.delete(id: Integer)

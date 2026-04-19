@@ -1,0 +1,11 @@
+@(account: Account)
+
+<h1>削除確認</h1>
+
+<p>@account.userName を削除しますか？</p>
+
+<form action="/accounts/delete/@account.accountId" method="POST">
+    <button type="submit">削除</button>
+</form>
+
+<a href="/accounts">戻る</a>
